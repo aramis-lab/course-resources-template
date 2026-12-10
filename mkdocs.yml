@@ -1,0 +1,67 @@
+site_name: Template for a course with practical sessions
+site_author: ARAMIS Lab contributors
+site_url: https://www.aramislab.fr/course-resources-template/
+site_description: Template for presenting course resources, including lab assignments.
+docs_dir: pages
+site_dir: public/pages
+
+# Repository
+repo_name: aramis-lab/course-resources-template
+repo_url: https://github.com/aramis-lab/course-resources-template
+
+# Copyright
+copyright: '&copy; 2026 ARAMIS Lab'
+
+# Configuration
+theme:
+  name: material
+  icon:
+    repo: material/github
+  language: en
+  logo: ../images/aramis-logo-white.png
+  favicon: ../images/aramis-icon.png
+  features:
+    - navigation.indexes
+    - content.tabs.link
+
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: purple
+      toggle:
+        icon: material/toggle-switch
+        name: Switch to light mode
+
+# Extensions
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: True
+  - abbr
+  - pymdownx.snippets:
+      base_path: pages
+      auto_append:
+        - snippets/abbreviations.md
+        - snippets/progress_bar.md
+  - footnotes
+  - attr_list
+  - md_in_html
+
+# Plugins
+plugins:
+  - search:
+      lang: en
+
+# Page tree
+nav:
+  - Home: index.md
+  - Website home: https://www.aramislab.fr/course-resources-template/
+  - Session 1: session-1.md

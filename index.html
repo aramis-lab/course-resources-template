@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="/course-resources-template/">    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Template</title>
+  <link rel="icon" href="images/aramis-icon.png">
+
+  <style>
+    :root {
+      --primary: #231879;
+      --primary-light: rgb(254, 76, 28, 0.25);
+      --background: #f5f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--background);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 70px 24px;
+    }
+
+    .intro {
+      margin-bottom: 45px;
+      text-align: center;
+    }
+
+    .logo-image {
+      width: 50px;
+      height: 50px;
+    }
+
+    h1 {
+      margin: 12px 0;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+    }
+
+    .tagline {
+      margin: 0;
+      color: var(--primary);
+      font-size: 1.1rem;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+      counter-reset: card-number;
+    }
+
+    .menu-section {
+      margin-bottom: 36px;
+    }
+
+    .menu-section > h2 {
+      margin: 0 0 16px;
+      font-size: 1.5rem;
+    }
+
+    .menu-card {
+      display: block;
+      padding: 28px;
+      color: var(--text);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(31, 41, 55, 0.08);
+      counter-increment: card-number;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 30px var(--primary-light);
+    }
+
+    .menu-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.25rem;
+    }
+
+    .menu-card h3:before {
+      content: counter(card-number) ". ";
+    }
+
+    .menu-card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    footer {
+      padding: 25px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    .github-link {
+      display: block;
+      width: fit-content;
+      margin: 0 auto 24px;
+      color: var(--muted);
+    }
+
+    .github-link:hover {
+      color: var(--primary);
+    }
+
+</style>
+</head>
+
+<body>
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <img
+        class="logo-image"
+        src="images/aramis-icon.png"
+        alt="ARAMIS Lab logo"
+      >
+
+      <h1 id="page-title">Template</h1>
+      <p class="tagline">Gather here your presentations</p>
+    </section>
+
+    <section class="menu-section" aria-labelledby="slides-heading">
+      <h2 id="slides-heading">Slides</h2>
+      <div class="menu-grid">
+        <a class="menu-card" href="1-example/index.html">
+          <h3>An Example</h3>
+          <p>A presentation that looks like Beamer</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="menu-section" aria-labelledby="pages-heading">
+      <h2 id="pages-heading">Practical sessions</h2>
+      <div class="menu-grid">
+        <a class="menu-card" href="pages/session-1/">
+          <h3>Session 1</h3>
+          <p>First session of hands-on exercises and materials</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <a class="github-link" href="https://github.com/aramis-lab/course-resources-template" aria-label="View this project on GitHub">
+    Source code
+  </a>
+
+  <footer>
+    &copy; 2026 ARAMIS Lab
+  </footer>
+</body>
+</html>
