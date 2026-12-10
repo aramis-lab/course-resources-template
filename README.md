@@ -74,10 +74,17 @@ Create a markdown file in `slides/`. The name of the file **must start with a nu
 Then, modify `index.html`, which is the homepage, by adding a reference to your new presentation:
 
 ```html
+    <section class="menu-section" aria-labelledby="slides-heading">
+      <h2 id="slides-heading">Slides</h2>
+      <div class="menu-grid">
+        ...
         <a class="menu-card" href="2-new-presentation/index.html">
           <h3>A new presentation</h3>
           <p>Blabla</p>
         </a>
+        ...
+      </div>
+    </section>
 ```
 
 > [!NOTE]
@@ -94,19 +101,27 @@ nav:
   - Home: index.md
   - Slides: https://www.aramislab.fr/course-resources-template/
   - Session 1: first-session.md
-  - Session 1: second-session.md
+  - Session 2: second-session.md
 ```
 
-Then, modify `index.html` by adding a reference to your new practical:
+Then, modify `index.html` by adding a reference to your new practical session:
 
 ```html
+    <section class="menu-section" aria-labelledby="pages-heading">
+      <h2 id="pages-heading">Practical sessions</h2>
+      <div class="menu-grid">
+        ...
         <a class="menu-card" href="pages/second-session/">
           <h3>Session 2</h3>
           <p>Blabla</p>
         </a>
+        ...
+      </div>
+    </section>
+  </main>
 ```
 
-## Deploy your presentations online
+## Deploy your website online
 
 If you want to deploy the series of presentations online, for example to share them, do the following steps:
 
