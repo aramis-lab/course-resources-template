@@ -63,5 +63,5 @@ plugins:
 # Page tree
 nav:
   - Home: index.md
-  - Website home: https://www.aramislab.fr/course-resources-template/
-  - Session 1: session-1.md
+  - Slides: https://www.aramislab.fr/course-resources-template/
+  - Session 1: first-session.md

@@ -1,10 +1,12 @@
-# Template for a series of developer presentations
+# Template for course resources
 
-To build a series of HTML presentation from Markdown files, like [this one](https://www.aramislab.fr/course-resources-template/).
+To build a series of HTML presentations and practical sessions from Markdown files, like [this one](https://www.aramislab.fr/course-resources-template/).
 
-If you only have a single presentation to build, prefer [this template](https://github.com/aramis-lab/dev-presentation).
+If you are only interested in HTML slides, prefer [this template](https://github.com/aramis-lab/multiple-dev-presentations) or [this one](https://github.com/aramis-lab/dev-presentation).
 
-This repo was generated with the tool [Slidev](https://sli.dev/). Have a look at [this](https://aramislab.fr/dev-presentation) to see what Slidev can do!
+This repo was generated with the tool [Slidev](https://sli.dev/) for the presentations. Have a look at [this](https://aramislab.fr/dev-presentation) to see what Slidev can do!
+
+It uses [MkDocs](https://www.mkdocs.org/) for the practical sessions.
 
 To create your own presentations, [create a GitHub repository in the ARAMIS Lab organization](https://github.com/organizations/aramis-lab/repositories/new), select this repository as a template, and follow these instructions:
 
@@ -72,14 +74,37 @@ Create a markdown file in `slides/`. The name of the file **must start with a nu
 Then, modify `index.html`, which is the homepage, by adding a reference to your new presentation:
 
 ```html
-      <a class="menu-card" href="2-new-presentation/index.html">
-        <h3>A new presentation</h3>
-        <p>Blabla</p>
-      </a>
+        <a class="menu-card" href="2-new-presentation/index.html">
+          <h3>A new presentation</h3>
+          <p>Blabla</p>
+        </a>
 ```
 
 > [!NOTE]
 > Here, the markdown is named `slides/2-new-presentation.md`.
+
+## Add a new practical session
+
+Create a markdown file in `pages/`.
+
+Then, modify the `mkdocs.yml` to add your page in the `nav:` section.
+
+```yaml
+nav:
+  - Home: index.md
+  - Slides: https://www.aramislab.fr/course-resources-template/
+  - Session 1: first-session.md
+  - Session 1: second-session.md
+```
+
+Then, modify `index.html` by adding a reference to your new practical:
+
+```html
+        <a class="menu-card" href="pages/second-session/">
+          <h3>Session 2</h3>
+          <p>Blabla</p>
+        </a>
+```
 
 ## Deploy your presentations online
 
