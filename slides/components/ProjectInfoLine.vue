@@ -19,7 +19,7 @@
                 title="ARAMIS Lab"
                 aria-label="ARAMIS Lab"
               >
-                <img src="../../images/full-logo-aramis.png" alt="ARAMIS Lab Logo" />
+                <img :src="aramisLogo" alt="ARAMIS Lab Logo" />
               </a>
 
               <a
@@ -48,6 +48,7 @@
 
 <script setup lang="ts">
 import SlidesTotal from "@slidev/client/builtin/SlidesTotal.vue";
+import aramisLogo from "../../images/full-logo-aramis.png";
 </script>
 
 <style scoped>
